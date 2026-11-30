@@ -45,7 +45,7 @@ This repository documents a structured 15-day intensive study of the Rust progra
 ## Curriculum
 
 <p align="center">
-  <img src="assets/progress.svg" alt="Progress: 4 of 15 days completed, Day 5 in progress" width="100%">
+  <img src="assets/progress.svg" alt="Progress: 5 of 15 days completed, Day 6 up next" width="100%">
 </p>
 
 | Day | Topic                                                                                                           | Status                                                                         |
@@ -65,6 +65,23 @@ This repository documents a structured 15-day intensive study of the Rust progra
 | 13  | Unsafe Rust, FFI with C, macros, performance tuning, memory layout                                              | ![Pending](https://img.shields.io/badge/-Pending-4b5563?style=flat-square)     |
 | 14  | CI/CD, property testing, fuzzing, release profiles, API design patterns                                         | ![Pending](https://img.shields.io/badge/-Pending-4b5563?style=flat-square)     |
 | 15  | Capstone finalization, benchmarks, code review, 3-month learning roadmap                                        | ![Pending](https://img.shields.io/badge/-Pending-4b5563?style=flat-square)     |
+
+### Reading Progress — _The Rust Programming Language_
+
+Chapters 1–10 of [the Rust Book](https://doc.rust-lang.org/book/title-page.html) are complete, including every section of Chapter 10 (generics, traits, and lifetimes).
+
+| Ch. | Title                                                                                                                                   | Status                                                                         |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| 01  | [Getting Started](https://doc.rust-lang.org/book/ch01-00-getting-started.html)                                                          | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 02  | [Programming a Guessing Game](https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html)                                       | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 03  | [Common Programming Concepts](https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html)                                  | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 04  | [Understanding Ownership](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html)                                          | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 05  | [Using Structs to Structure Related Data](https://doc.rust-lang.org/book/ch05-00-structs.html)                                          | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 06  | [Enums and Pattern Matching](https://doc.rust-lang.org/book/ch06-00-enums.html)                                                         | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 07  | [Packages, Crates, and Modules](https://doc.rust-lang.org/book/ch07-00-managing-growing-projects-with-packages-crates-and-modules.html) | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 08  | [Common Collections](https://doc.rust-lang.org/book/ch08-00-common-collections.html)                                                    | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 09  | [Error Handling](https://doc.rust-lang.org/book/ch09-00-error-handling.html)                                                            | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
+| 10  | [Generic Types, Traits, and Lifetimes](https://doc.rust-lang.org/book/ch10-00-generics.html)                                            | ![Completed](https://img.shields.io/badge/-Completed-2e7d32?style=flat-square) |
 
 ---
 
